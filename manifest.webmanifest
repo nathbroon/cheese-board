@@ -1,0 +1,22 @@
+{
+  "name": "Cheese Board Builder",
+  "short_name": "Cheese Board",
+  "description": "Pick cheeses, charcuterie, sides and drinks, then see your board styled, with cutting tips, drink pairings, a countdown plan and a shopping list.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2a211b",
+  "theme_color": "#2a211b",
+  "categories": ["food", "lifestyle"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ],
+  "screenshots": [
+    {"src": "screenshots/desktop.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Pick a starting board"},
+    {"src": "screenshots/phone-board.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "The live board"},
+    {"src": "screenshots/phone-final.jpg", "sizes": "780x1688", "type": "image/jpeg", "form_factor": "narrow", "label": "The finished board with drinks"}
+  ]
+}
